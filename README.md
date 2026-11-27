@@ -186,8 +186,7 @@ jupyter notebook
 - Model predictions should be validated before being used for real customer retention decisions.
 
 ## 13. Conclusion
-
-This project demonstrates how Python, SQL, exploratory data analysis, and machine learning can be combined to investigate customer churn and develop
+This project demonstrates how Python, SQL, data analysis, and visualization can be used to understand customer churn patterns, identify high-risk customers, and generate insights that support better customer retention strategies. It provided practical experience in data cleaning, SQL analysis, visualization, and building a complete data analytics project.
 ## 14. Project Visualizations
 
 ### 1. Customer Churn Distribution
