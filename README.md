@@ -188,3 +188,25 @@ jupyter notebook
 ## 13. Conclusion
 
 This project demonstrates how Python, SQL, exploratory data analysis, and machine learning can be combined to investigate customer churn and develop
+## 14. Project Visualizations
+
+### 1. Customer Churn Distribution
+![Churn Distribution](outputs/charts/churn_distribution.png)
+
+### 2. Contract-Wise Churn Analysis
+![Contract Wise Churn](outputs/charts/contract_wise_churn.png)
+
+### 3. Payment Method Churn Analysis
+![Payment Method Churn](outputs/charts/payment_method_churn.png)
+
+### 4. Customer Correlation Heatmap
+![Correlation Heatmap](outputs/charts/customer_correlation_heatmap.png)
+
+### 5. Machine Learning Model Performance
+![Model Performance](outputs/charts/model_performance_comparison.png)
+
+### 6. Customer Churn Risk Distribution
+![Churn Risk Distribution](outputs/charts/churn_risk_distribution.png)
+
+### 7. Top 10 Feature Importance
+![Feature Importance](outputs/charts/top_10_feature_importance.png)
